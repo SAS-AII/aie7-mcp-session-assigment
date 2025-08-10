@@ -82,12 +82,18 @@ The server provides a `web_search` tool that can be used to search the web for i
 
 There are a few activities for this assignment!
 
-### 🏗️ Activity #1: 
+### 🏗️ Activity #1: ✅
 
-Choose an API that you enjoy using - and build an MCP server for it!
+- Built an MCP tool for the Chess.com API to fetch player details and ratings.
+- Implemented as `chess_player_stats` in `server.py` and routed via `chess_router.py`.
 
-### 🏗️ Activity #2: 
+### 🏗️ Activity #2: LangGraph + MCP Chess App ✅
 
-Build a simple LangGraph application that interacts with your MCP Server.
-
-You can find details [here](https://github.com/langchain-ai/langchain-mcp-adapters)!
+- Implemented a LangGraph ReAct agent that connects to the local MCP server and automatically selects chess tools for natural-language queries.
+- Requirements:
+  - Install Stockfish and ensure `stockfish` is in your PATH (or set `STOCKFISH_PATH` in `.env`).
+  - Set `.env` variables: `OPENAI_API_KEY`, `CHESS_USERNAME`. Optional: `TAVILY_API_KEY`, `STOCKFISH_PATH`.
+- Run:
+  ```bash
+  uv run main.py
+  ```
